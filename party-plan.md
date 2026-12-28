@@ -1,5 +1,5 @@
 # Garden party plan
 
-Start time: 6 pm
+Start time: 5 pm
 
 Bring: snacks and a chair
